@@ -1,0 +1,9 @@
+body{margin:0;background:#0b0b0b;color:#fff;font-family:Arial}
+header{background:#111;padding:12px}
+nav button{margin-right:6px}
+.page{padding:16px}
+.hidden{display:none}
+#messages{height:350px;overflow:auto;border:1px solid #333;padding:8px}
+.input-row{display:flex;gap:6px;margin-top:8px}
+input{flex:1;padding:6px}
+.plan{border:1px solid #333;padding:10px;margin:6px 0}

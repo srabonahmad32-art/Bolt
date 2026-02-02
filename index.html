@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bolting.now.us</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Bolting.now.us</h1>
+<p>AI by Vertex</p>
+<nav>
+<button onclick="view('chat')">Chat</button>
+<button onclick="view('auth')">Login</button>
+<button onclick="view('plans')">Upgrade</button>
+</nav>
+</header>
+
+<section id="chat" class="page">
+<div id="messages"></div>
+<div class="input-row">
+<input id="prompt" placeholder="Message Bolting…" />
+<button onclick="send()">Send</button>
+</div>
+</section>
+
+<section id="auth" class="page hidden">
+<input placeholder="Email">
+<input placeholder="Password" type="password">
+<button>Login</button>
+<button>Sign up</button>
+</section>
+
+<section id="plans" class="page hidden">
+<h2>Upgrade Plan</h2>
+<div class="plan">Free — GPT-4o mini</div>
+<div class="plan">Plus — GPT-5</div>
+<div class="plan">Pro — GPT-5 + Agent Mode</div>
+
+<h3>Pay with</h3>
+<button onclick="pay('card')">Credit / Debit</button>
+<button onclick="pay('paypal')">PayPal</button>
+<button onclick="pay('bkash')">bKash</button>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
